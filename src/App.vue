@@ -439,6 +439,8 @@ async function submitForm() {
       Аудитория события · {{ event.city }} ·
       <a :href="event.phoneHref">{{ event.phoneDisplay }}</a>
       · {{ event.telegramHint }}
+      ·
+      <a href="./kvartirnik/">Вариант с квартирником</a>
     </div>
   </footer>
 </template>
