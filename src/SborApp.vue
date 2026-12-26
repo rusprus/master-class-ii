@@ -17,7 +17,7 @@ const activeLesson = ref(0)
 
 const event = {
   city: 'Санкт-Петербург',
-  place: 'Квартира у канала',
+  place: 'Квартира у Фонтанки',
   seats: '10 мест',
   duration: '3,5 часа',
   timeLabel: 'Вечер, около 19:00',
@@ -111,7 +111,7 @@ const currentSegment = computed(() => segments.find((item) => item.id === active
 
 const draftMessage = computed(() => {
   return [
-    'Заявка на квартирник у канала',
+    'Заявка на сбор у Фонтанки',
     `Имя: ${form.name}`,
     `Роль: ${form.role}`,
     `Контакт: ${form.contact}`,
@@ -140,7 +140,7 @@ async function submitForm() {
 <template>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="#top" @click="closeMenu">Квартирник у канала</a>
+      <a class="brand" href="#top" @click="closeMenu">Сбор у Фонтанки</a>
       <button class="menu-btn" type="button" @click="menuOpen = !menuOpen">
         {{ menuOpen ? 'Закрыть' : 'Меню' }}
       </button>
@@ -159,19 +159,20 @@ async function submitForm() {
       <img
         class="hero-photo"
         :src="windowCoffee"
-        alt="Вид из окна квартиры на канал и петербургские дома"
+        alt="Вид из окна квартиры на Фонтанку и петербургские дома"
       />
       <div class="wrap hero-copy">
         <div class="eyebrow">{{ event.city }} · {{ event.place }}</div>
-        <h1>Квартирник у канала</h1>
+        <h1>Сбор у Фонтанки</h1>
         <p>
-          Вечер для своих из event. В квартире у воды вместе с Дарьей Драгун
-          определяем, кому продавать событие. Агенты собирают исследование,
-          зал проверяет сегменты.
+          Домашний сбор для своих из event. В квартире у Фонтанки вместе с
+          Дарьей Драгун определяем, кому продавать событие. Агенты собирают
+          исследование, зал проверяет сегменты.
         </p>
         <div class="hero-actions">
           <a class="btn" href="#signup">Занять место</a>
           <a class="btn btn-ghost" href="#place">Смотреть квартиру</a>
+          <a class="btn btn-ghost" href="../segmenty/">Карта сегментов</a>
         </div>
         <div class="meta-row">
           <span class="chip">{{ event.timeLabel }}</span>
@@ -187,8 +188,8 @@ async function submitForm() {
           <p class="section-kicker">Место</p>
           <h2>Квартира с высокими окнами</h2>
           <p class="lead">
-            Десять человек, деревянные окна, канал под стеклом. Работаем за
-            одним столом и одним экраном. Пауза — у окна, с видом на воду и
+            Десять человек, деревянные окна, Фонтанка под стеклом. Работаем за
+            одним столом и одним экраном. Пауза — у окна, с видом на реку и
             крыши.
           </p>
           <div class="facts">
@@ -210,7 +211,7 @@ async function submitForm() {
           <img
             class="tall"
             :src="canalEvening"
-            alt="Вечерний канал и мокрый гранит набережной"
+            alt="Вечерняя Фонтанка и мокрый гранит набережной"
           />
           <div class="stack">
             <img :src="roofs" alt="Крыши Петербурга и Лахта-центр вдали" />
@@ -228,7 +229,7 @@ async function submitForm() {
       <div class="wrap split">
         <div>
           <p class="section-kicker">Первый кейс</p>
-          <h2>На квартирнике помогаем Дарье найти заказчика</h2>
+          <h2>На сборе помогаем Дарье найти заказчика</h2>
           <p class="lead">
             Дарья собирает городские, дворовые и зимние программы в Петербурге
             под ключ. За вечер разбираем её оффер и тем же путём смотрим задачи
@@ -367,7 +368,7 @@ async function submitForm() {
           <p class="section-kicker">Запись</p>
           <h2>Десять мест у окна</h2>
           <p class="lead">
-            Можно прийти со своим оффером. На квартирнике смотрим, кому вы
+            Можно прийти со своим оффером. На сборе смотрим, кому вы
             продаёте событие и какой сегмент стоит взять первым.
           </p>
           <div class="contact-ways">
@@ -424,11 +425,13 @@ async function submitForm() {
 
   <footer class="site-footer">
     <div class="wrap">
-      Квартирник у канала · {{ event.city }} ·
+      Сбор у Фонтанки · {{ event.city }} ·
       <a :href="event.phoneHref">{{ event.phoneDisplay }}</a>
       · {{ event.telegramHint }}
       ·
       <a href="../">Вариант про аудиторию</a>
+      ·
+      <a href="../segmenty/">Карта сегментов</a>
     </div>
   </footer>
 </template>

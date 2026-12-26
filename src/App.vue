@@ -16,7 +16,7 @@ const activeLesson = ref(0)
 
 const event = {
   city: 'Санкт-Петербург',
-  place: 'Встреча у канала',
+  place: 'Встреча у Фонтанки',
   seats: '10 мест',
   duration: '3,5 часа',
   timeLabel: 'Вечер, около 19:00',
@@ -353,7 +353,7 @@ async function submitForm() {
       <div class="wrap split">
         <div>
           <p class="section-kicker">Где встречаемся</p>
-          <h2>Петербург, вид на канал</h2>
+          <h2>Петербург, вид на Фонтанку</h2>
           <p class="lead">
             Десять человек, один экран, разбор живого кейса. Место нужно для
             работы и разговора, центр встречи — аудитория и продажа.
@@ -362,7 +362,7 @@ async function submitForm() {
         <img
           class="place-photo"
           :src="windowCoffee"
-          alt="Вид из окна на канал и петербургские дома"
+          alt="Вид из окна на Фонтанку и петербургские дома"
         />
       </div>
     </section>
@@ -440,7 +440,9 @@ async function submitForm() {
       <a :href="event.phoneHref">{{ event.phoneDisplay }}</a>
       · {{ event.telegramHint }}
       ·
-      <a href="./kvartirnik/">Вариант с квартирником</a>
+      <a href="./sbor/">Сбор у Фонтанки</a>
+      ·
+      <a href="./segmenty/">Карта сегментов</a>
     </div>
   </footer>
 </template>

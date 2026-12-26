@@ -242,6 +242,7 @@ select {
 
 section {
   padding: 88px 0;
+  scroll-margin-top: 84px;
 }
 
 .section-kicker {
@@ -477,6 +478,69 @@ h2 {
 .chart-note {
   margin-top: 14px;
   font-size: 14px;
+}
+
+.chart-note a,
+.links a {
+  color: var(--wood-deep);
+}
+
+.case .chart-note a {
+  color: var(--lamp);
+}
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.family-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.family-pill {
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.family-pill.active,
+.family-pill:hover {
+  background: rgba(240, 194, 122, 0.18);
+  border-color: var(--lamp);
+}
+
+.detail-grid,
+.detail-lists {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.detail-grid strong,
+.detail-lists strong {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.detail-grid p,
+.detail-lists li {
+  margin: 0;
+  color: rgba(244, 238, 228, 0.82);
+}
+
+.detail-lists ul {
+  margin: 0;
+  padding-left: 18px;
 }
 
 .place-grid .tall {
@@ -731,7 +795,10 @@ pre.form-note {
   .photo-row,
   .lesson-grid,
   .funnel,
-  .bar-row {
+  .bar-row,
+  .stat-row,
+  .detail-grid,
+  .detail-lists {
     grid-template-columns: 1fr;
   }
 

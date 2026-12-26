@@ -9,7 +9,8 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(__dirname, 'index.html'),
-        kvartirnik: resolve(__dirname, 'kvartirnik/index.html'),
+        sbor: resolve(__dirname, 'sbor/index.html'),
+        segmenty: resolve(__dirname, 'segmenty/index.html'),
       },
     },
   },
