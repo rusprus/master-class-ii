@@ -452,10 +452,6 @@ async function submitForm() {
       Сбор у Фонтанки · {{ event.city }} ·
       <a :href="event.phoneHref">{{ event.phoneDisplay }}</a>
       · {{ event.telegramHint }}
-      ·
-      <a href="../sbor/">Страница сбора</a>
-      ·
-      <a href="../">Вариант про аудиторию</a>
     </div>
   </footer>
 </template>

@@ -8,8 +8,6 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'index.html'),
-        sbor: resolve(__dirname, 'sbor/index.html'),
         segmenty: resolve(__dirname, 'segmenty/index.html'),
       },
     },
