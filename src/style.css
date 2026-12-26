@@ -93,6 +93,11 @@ select {
   color: var(--ink);
 }
 
+.nav a.btn,
+.nav a.btn:hover {
+  color: var(--paper);
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
